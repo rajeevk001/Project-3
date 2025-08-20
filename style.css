@@ -1,0 +1,164 @@
+ .bg {
+     background-color: #ffbe98;
+ }
+
+ .right-align {
+     float: right;
+     margin-right: 5px;
+ }
+
+ .text {
+     font-size: 12px;
+ }
+
+ .para1 {
+     margin-top: 70px;
+ }
+
+ .btn {
+     background-color: red;
+     color: white;
+     border-radius: 0%;
+ }
+
+ .btn:hover {
+     background-color: #000;
+     color: white;
+ }
+
+ .circle {
+     width: 100px;
+     height: 100px;
+     border-radius: 50%;
+     background-color: #3498db;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 24px;
+ }
+
+ .vase {
+     margin-top: 150px;
+ }
+
+ .margin {
+     margin-right: 70px;
+ }
+
+ .margin2 {
+     margin-left: 505px;
+ }
+
+ .border {
+     border-radius: 0%;
+ }
+
+ .headerbase {
+     background: url(images/banner.jpg) no-repeat;
+     background-size: cover;
+ }
+
+ .bg2 {
+     background-color: #fbfbfb;
+ }
+
+ .headerbase2 {
+     background: url(images/about.png) no-repeat;
+     background-size: cover;
+ }
+
+ .bg3 {
+     background-color: #f8f8f8;
+ }
+
+ .circle {
+     width: 60%;
+     border-radius: 50%;
+     margin: 0 auto;
+     height: 40%;
+ }
+
+ .border {
+     border-radius: 0%;
+ }
+
+ .icon-box {
+     display: flex;
+     padding-left: 85px;
+ }
+
+ .icon {
+     width: 35px;
+     /* Adjust the width of the square box */
+     height: 35px;
+     /* Adjust the height of the square box */
+     border: 1px solid #000;
+     /* Optional: Add border for the box */
+     display: flex;
+     align-items: flex-start;
+     /* Align icons to the top */
+     justify-content: center;
+     /* Center align icons horizontally */
+     margin: 0 10px;
+     /* Optional: Add margin between boxes */
+ }
+
+ .fa-brands {
+     font-size: 20px;
+     /* Adjust the size of the icons */
+     margin-top: 7px;
+ }
+
+ .pr {
+     margin-right: 50%;
+ }
+
+ .headerbase3 {
+     background: url(images/img1.png) no-repeat;
+     background-size: cover;
+     width: 50%;
+ }
+
+ .circle3 {
+     width: 250px;
+     /* Adjust as needed */
+     height: 250px;
+     /* Adjust as needed */
+     background-color: blue;
+     /* Circle color */
+     border-radius: 50%;
+     /* Makes the div circular */
+ }
+
+ .para {
+     float: left;
+ }
+
+ .img1 {
+     max-width: 600px;
+ }
+
+ .form {
+     padding-left: 40%;
+ }
+
+
+
+ .navbar {
+     position: fixed;
+     width: 100%;
+ }
+
+ navbar.scrolled {
+     background-color: #333;
+     /* Color on scroll */
+ }
+
+ .tc {
+     text-align: center;
+ }
+
+ .headerbase5 {
+     background: url(images/contact.jpg) no-repeat;
+     background-size: cover;
+ }
